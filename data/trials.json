@@ -318,6 +318,130 @@
           "notes": "5-year follow-up: 107 analyzed, 120 genetically matched external controls; median follow-up 71.1 months (IQR 66.9–77.7) vs 117.8 months (98.3–128.6)."
         }
       ]
+    },
+    {
+      "trial_id": "EMN24 IsKia",
+      "aliases": ["IsKia", "IsKia TRIAL", "EMN24"],
+      "nct_id": "NCT04483739",
+      "eudract": null,
+      "registry_title": "Isa-KRd vs KRd in Newly Diagnosed Multiple Myeloma Patients Eligible for Autologous Stem Cell Transplantation (IsKia TRIAL)",
+      "official_title": "Phase III Study of Isatuximab-Carfilzomib-Lenalidomide-Dexamethasone (Isa-KRd) Versus Carfilzomib-Lenalidomide-Dexamethasone (KRd) in Newly Diagnosed Multiple Myeloma Patients Eligible for Autologous Stem Cell Transplantation (IsKia TRIAL)",
+      "disease": "Multiple myeloma",
+      "setting": "NDMM_TE",
+      "phase": "PHASE3",
+      "design": "Randomized, open-label, phase 3; 42 European centres in 8 countries; Isa-KRd vs KRd pre-ASCT induction and post-ASCT consolidation, then 12 cycles of light consolidation; lenalidomide maintenance per standard of care",
+      "sponsor": "European Myeloma Network (EMN); funded by Sanofi and Amgen (no role in design/conduct/analysis per paper)",
+      "registry_status": "ACTIVE_NOT_RECRUITING",
+      "registry_start_date": "2020-09-25",
+      "registry_primary_completion_date": "2025-07-31",
+      "registry_completion_date": "2032-12-31",
+      "registry_enrollment": 302,
+      "era_tag": "anti-CD38_quadruplet",
+      "arms": [
+        {
+          "arm_id": "ISKIA-A",
+          "label": "KRd induction (4 cycles), MEL200-ASCT, KRd full-dose consolidation (4 cycles), light-intensity KRd consolidation (12 cycles) (control)",
+          "role": "comparator",
+          "regimen": ["carfilzomib", "lenalidomide", "dexamethasone"],
+          "maintenance": ["lenalidomide (standard of care, after light consolidation)"],
+          "n": 151
+        },
+        {
+          "arm_id": "ISKIA-B",
+          "label": "Isa-KRd, same schedule plus isatuximab 10 mg/kg iv (experimental)",
+          "role": "experimental",
+          "regimen": ["isatuximab", "carfilzomib", "lenalidomide", "dexamethasone"],
+          "maintenance": ["lenalidomide (standard of care, after light consolidation)"],
+          "n": 151
+        }
+      ],
+      "primary_endpoint": "Rate of MRD negativity (sensitivity 10^-5 or better) by NGS in the ITT population after post-ASCT full-dose consolidation",
+      "notes": "PFS is a key secondary endpoint but was NOT evaluable at this cutoff (58 PD/death events; 4-year PFS 80% in both arms). Protocol expects 91 PFS events ~71 months after last randomization. 10^-6 MRD analyses are exploratory (not prespecified). Modified IMS/IMWG CGS-style subgroup is exploratory and uses available data only (no t(14;20), no TP53 mutation, mono/biallelic del(1p32) not distinguished). Lean on this trial for high-risk MRD, not for PFS.",
+      "sources": [
+        {
+          "snapshot_id": "ISKIA-CTREG",
+          "type": "registry_record",
+          "citation": "ClinicalTrials.gov. NCT04483739 (IsKia TRIAL). Retrieved via API v2, December 2026.",
+          "url": "https://clinicaltrials.gov/study/NCT04483739",
+          "data_cutoff": null,
+          "median_followup_months": null,
+          "access": "open",
+          "license": "ClinicalTrials.gov public record",
+          "retrieved": "December 2026",
+          "notes": "Phase 3, randomized, enrollment 302, start 2020-09-25, primary completion 2025-07-31, completion 2032-12-31, sponsor European Myeloma Network B.V., primary outcome MRD negativity after ASCT consolidation by NGS."
+        },
+        {
+          "snapshot_id": "ISKIA-NATMED-2026",
+          "type": "journal_article",
+          "citation": "Gay F, Roeloffzen W, Dimopoulos MA, et al. Isatuximab, carfilzomib, lenalidomide and dexamethasone in newly diagnosed multiple myeloma: a randomized phase 3 trial. Nat Med. 2026;32(5):1773-1782.",
+          "doi": "10.1038/s41591-026-04282-0",
+          "pmid": "41942646",
+          "pmcid": "PMC13190300",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13190300/",
+          "data_cutoff": "2025-09-10",
+          "median_followup_months": 48,
+          "access": "open access",
+          "license": "CC BY 4.0",
+          "retrieved": "December 2026 (Europe PMC full-text XML)",
+          "notes": "Median follow-up 48 months (IQR 45-51) from randomization. Enrollment period 7 Oct 2020 to 15 Nov 2021. Enrolled n=302 (151 per arm)."
+        }
+      ]
+    },
+    {
+      "trial_id": "CEPHEUS",
+      "aliases": ["CEPHEUS", "D-VRd TIE"],
+      "nct_id": "NCT03652064",
+      "eudract": null,
+      "registry_title": null,
+      "official_title": null,
+      "disease": "Multiple myeloma",
+      "setting": "NDMM_TNE",
+      "phase": "PHASE3",
+      "design": "Randomized, open-label, phase 3; 8 cycles of D-VRd vs VRd followed by D-Rd vs Rd until progression; transplant-ineligible or transplant-deferred population",
+      "sponsor": "Janssen Research & Development, LLC",
+      "registry_status": "not queried",
+      "registry_start_date": null,
+      "registry_primary_completion_date": null,
+      "registry_completion_date": null,
+      "registry_enrollment": null,
+      "era_tag": "anti-CD38_quadruplet",
+      "arms": [
+        {
+          "arm_id": "CEPHEUS-A",
+          "label": "VRd x8 then Rd until progression (control)",
+          "role": "comparator",
+          "regimen": ["bortezomib", "lenalidomide", "dexamethasone"],
+          "maintenance": ["lenalidomide plus dexamethasone (Rd) until progression"],
+          "n": 198
+        },
+        {
+          "arm_id": "CEPHEUS-B",
+          "label": "Subcutaneous daratumumab + VRd x8 then D-Rd until progression (experimental)",
+          "role": "experimental",
+          "regimen": ["daratumumab (subcutaneous)", "bortezomib", "lenalidomide", "dexamethasone"],
+          "maintenance": ["daratumumab", "lenalidomide", "dexamethasone (D-Rd) until progression"],
+          "n": 197
+        }
+      ],
+      "primary_endpoint": "Overall MRD-negativity rate at 10^-5 by next-generation sequencing",
+      "notes": "NCT03652064 taken from the Nature Medicine paper text; the registry record itself was not queried in this sprint (see extraction_log). Data cutoff 7 May 2024. Median follow-up 58.7 months. Important design difference from PERSEUS: both arms continue Rd (not lenalidomide alone) until progression, so CEPHEUS is not a like-for-like transplant-ineligible mirror of PERSEUS. COVID-19 affected OS (24 deaths, 21.6% of all deaths); sensitivity analyses adjusting for COVID-19 deaths given.",
+      "sources": [
+        {
+          "snapshot_id": "CEPHEUS-NATMED-2025",
+          "type": "journal_article",
+          "citation": "Usmani SZ, Facon T, Hungria V, et al. Daratumumab plus bortezomib, lenalidomide and dexamethasone for transplant-ineligible or transplant-deferred newly diagnosed multiple myeloma: the randomized phase 3 CEPHEUS trial. Nat Med. 2025;31(4):1195-1202.",
+          "doi": "10.1038/s41591-024-03485-7",
+          "pmid": "39910273",
+          "pmcid": "PMC12003169",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12003169/",
+          "data_cutoff": "2024-05-07",
+          "median_followup_months": 58.7,
+          "access": "open access",
+          "license": "CC BY 4.0",
+          "retrieved": "December 2026 (Europe PMC full-text XML)",
+          "notes": "Author correction exists: Nat Med. 2025;31(4):1366 (PMC12003187); not yet checked for affected values."
+        }
+      ]
     }
   ]
 }

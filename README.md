@@ -8,7 +8,7 @@ Research tool only. Not medical advice. No patient-specific treatment recommenda
 
 ## Status
 
-**Phase 0, sprint 2 (4 trials curated; 48 outcome rows; 6 definition entries incl. the IMS–IMWG CGS reference; 0 clinically reviewed).**
+**Phase 0, sprint 3 (6 trials curated; 77 outcome rows; 10 definition entries incl. the IMS–IMWG CGS reference; 0 clinically reviewed).**
 
 | Trial | NCT | Design | Population | Snapshots used |
 |---|---|---|---|---|
@@ -16,8 +16,10 @@ Research tool only. Not medical advice. No patient-specific treatment recommenda
 | GMMG-HD7 | NCT03617731 | Phase 3, randomized (Isa-RVd vs RVd) | NDMM, transplant-eligible | J Clin Oncol 2025 (Part 1 final); EHA 2022 high-risk abstract |
 | GMMG-CONCEPT | NCT03104842 | Phase 2, single-arm (Isa-KRd) | High-risk NDMM, TE + TNE cohorts | J Clin Oncol 2024; ClinicalTrials.gov record |
 | MUKnine OPTIMUM | NCT03188172 | Phase 2, single-arm, externally controlled (vs Myeloma XI) | UHiR/PCL NDMM, transplant-eligible | J Clin Oncol 2023 abstract; Lancet Oncol 2026 5-year abstract; ClinicalTrials.gov record |
+| EMN24 IsKia | NCT04483739 | Phase 3, randomized (Isa-KRd vs KRd) | NDMM, transplant-eligible, ≤70 years | Nat Med 2026 full text (PMC13190300); ClinicalTrials.gov record |
+| CEPHEUS | NCT03652064 | Phase 3, randomized (D-VRd vs VRd; TIE/TDE) | NDMM, transplant-ineligible or transplant-deferred | Nat Med 2025 full text (PMC12003169) |
 
-**First finding:** the high-risk answer depends on definition and design. PERSEUS's post-hoc CGS analysis (ASCO 2026 abstract; 434/709 NGS-evaluable) shows DVRd's relative PFS benefit preserved in CGS high-risk (adjusted HR 0.54, 95% CI 0.31–0.95; MRD 10⁻⁶ 56% vs 26%). GMMG-HD7's final analysis did **not** demonstrate PFS or post-transplant MRD benefit in its own high-risk subgroup (del17p/t(4;14)/t(14;16); 18–20%; underpowered), though its 2022 abstract with a wider definition showed an induction-MRD benefit. MUKnine OPTIMUM reports a large apparent PFS/OS advantage for intensified Dara-CVRd in UHiR disease versus a **non-randomized** Myeloma XI external control (5-year PFS HR 0.32, 0.22–0.45; OS HR 0.43, 0.28–0.65), except in patients with ≥3 HRCAs. The CGS consensus is now curated as the reference definition (its abstract and Table 1 disagree on two thresholds — logged). Definitions, assays, and designs differ; results cannot be pooled. No joint double-hit outcomes, subgroup safety, or mature OS by subgroup exist in this seed. See [evidence_map.md](evidence_map.md) and [data/evidence_gaps.md](data/evidence_gaps.md).
+**First finding:** high-risk conclusions depend on definition, assay, endpoint, and design. PERSEUS's post-hoc CGS analysis (ASCO 2026 abstract; 434/709 NGS-evaluable) shows DVRd's relative PFS benefit preserved in CGS high-risk (adjusted HR 0.54, 95% CI 0.31–0.95; MRD 10⁻⁶ 56% vs 26%). IsKia is the first randomized quadruplet trial with **numeric high-risk MRD data**: Isa-KRd vs KRd (n=302, TE) — 10⁻⁵ MRD negativity after post-ASCT full-dose consolidation 77% vs 67% (OR 1.67, 1.00–2.80) overall; in a modified IMS/IMWG high-risk approximation (34 vs 35 patients) 74% vs 57% at 10⁻⁵ and 68% vs 40% at 10⁻⁶; in 2+ HRCA (13 vs 15 patients) 77% vs 53% at 10⁻⁵ and 77% vs 27% at 10⁻⁶; 1-year sustained 10⁻⁶ 50% vs 26% (modified high-risk) and 62% vs 20% (2+ HRCA). These subgroups are small and exploratory, and PFS is immature (58 events; 4-year PFS 80% in both arms). GMMG-HD7's final analysis did **not** demonstrate PFS or post-transplant MRD benefit in its high-risk subgroup (del17p/t(4;14)/t(14;16); 18–20%; underpowered) — same IMWG-style definition, different backbone (RVd) and control (no KRd). CEPHEUS (D-VRd vs VRd, TIE/TDE) shows PFS HR 0.57 and MRD 60.9% vs 39.4% overall; its high-risk subgroup (12.7%/13.6%, 23/22 indeterminate) is described only as "generally consistent" with no numeric estimate. MUKnine OPTIMUM remains an externally controlled comparison (5-year PFS HR 0.32). Definitions, assays and designs differ; results cannot be pooled. See [evidence_map.md](evidence_map.md) and [data/evidence_gaps.md](data/evidence_gaps.md).
 
 ## Files
 
@@ -47,10 +49,12 @@ Research tool only. Not medical advice. No patient-specific treatment recommenda
 
 ## Open items for the next pass
 
-- Clinical and biostatistical review of all 48 rows ([data/reviews.json](data/reviews.json)). None have been reviewed yet.
+- Clinical and biostatistical review of all 77 rows ([data/reviews.json](data/reviews.json)). None have been reviewed yet.
+- **EMN24 IsKia:** PFS/OS immature (58 events, 4-year PFS 80% both arms); subgroup ORs for IMWG high-risk and figure panels (Fig 2, Fig 3, Extended Data Tables 3-4) not fully extracted; modified IMS/IMWG criteria miss TP53, t(14;20), and mono/biallelic del(1p32); small high-risk subgroup (34 vs 35) and 2+ HRCA (13 vs 15).
+- **CEPHEUS:** registry record not separately queried; author correction (Nat Med 2025;31:1366; PMC12003187) not checked; high-risk subgroup only qualitative (25 vs 27; 23/22 indeterminate); OS confounded by 24 COVID-19 deaths; comparator is VRd then Rd until progression.
 - **MUKnine OPTIMUM:** retrieve the open-access Lancet Oncol 2026 full text (subgroup HRs incl. ≥3 HRCAs, MRD, safety, baseline distribution, PCL outcomes); the 2023 JCO full text is subscription-only.
 - **CGS reference:** check the erratum (J Clin Oncol 2025;43(22):2553; PMC13470823); resolve the abstract vs Table 1 threshold wording (D-010).
 - **PERSEUS:** still missing NEJM full text/supplement/protocol detail (exact thresholds, data cutoff, per-arm subgroup n, absolute PFS by CGS group; full text HTTP 403).
 - **GMMG-HD7:** resolve the high-risk definition discrepancy between the JCO 2025 Table 1 footnote (no 1q) and the EHA 2022 abstract (gain1q21 included); extract subgroup HRs from Fig 1B / Data Supplement Fig A4.
-- Expand the seed: IMROZ, MAIA, ALCYONE, IsKia, DETERMINATION, FORTE, ENDURANCE, DRAMMATIC.
+- Expand the seed: IMROZ, MAIA, ALCYONE, DETERMINATION, FORTE, ENDURANCE, DRAMMATIC.
 - The static explorer is the first app slice: Evidence map, Outcome explorer (filters + source quotes), High-risk definitions, Gaps & ledger. Next app work waits on the first review pass; then add validation and more trials.

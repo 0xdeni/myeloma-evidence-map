@@ -21,6 +21,11 @@ What was retrieved, from where, and what failed. Every row in `data/outcomes.jso
 | PubMed abstract — PMID 40489728 (IMS–IMWG CGS consensus, J Clin Oncol 2025) | NCBI E-utilities `efetch` (plain text) | Citation (J Clin Oncol 2025;43(24):2739-2751; doi:10.1200/JCO-24-01893; PMCID PMC13445576; erratum J Clin Oncol 2025;43(22):2553); abstract criteria for CGS HRMM (del17p >20% clonal fraction and/or TP53 mutation; IgH translocation t(4;14)/t(14;16)/t(14;20) with 1q+ and/or del(1p32); monoallelic del(1p32)+1q+ or biallelic del(1p32); β2M ≥5.5 mg/L with creatinine <1.2 mg/dL) |
 | PMC full text HTML — PMC13445576 (IMS–IMWG CGS consensus) | `pmc.ncbi.nlm.nih.gov/articles/PMC13445576/` | Full text (author manuscript): Table 1 criteria and footnotes (del17p CCF ≥20% on CD138-purified cells; TP53 by NGS; 1q+ = gain 3 copies or amplification ≥4 copies; β2M >5.5 mg/dL with creatinine <1.2 mg/dL); body text (CCF ≥20% recommendation; high β2M ≥5.5 mg/dL); criteria require any 1 abnormality; risk assessment at diagnosis and relapse; considerations for NGS/iFISH |
 
+| Europe PMC full text XML — PMC13190300 (EMN24 IsKia, Nat Med 2026) | `ebi.ac.uk/europepmc/webservices/rest/PMC13190300/fullTextXML` | Full text (CC BY 4.0): 302 randomized TE NDMM (Isa-KRd 151 vs KRd 151), enrollment 7 Oct 2020–15 Nov 2021; median follow-up 48 months (IQR 45–51); data cutoff 10 Sep 2025. Primary endpoint MRD negativity 10⁻⁵ post-ASCT full-dose consolidation 116/151 (77%) vs 101/151 (67%), OR 1.67 (1.00–2.80), P=0.049; 10⁻⁶ 102 (68%) vs 72 (48%), OR 2.36 (1.47–3.79), P=0.0004. Post-induction, post-ASCT and light-consolidation MRD rates; 1-year sustained 10⁻⁶ 52% vs 38%, OR 1.82 (1.14–2.91), P=0.012. PFS immature (58 events; 4-year 80% both arms). High-risk definitions (IMWG, modified IMS/IMWG, HRCA count), baseline counts, high-risk subgroup MRD rates and safety extracted |
+| ClinicalTrials.gov API v2 — NCT04483739 (EMN24 IsKia) | `clinicaltrials.gov/api/v2/studies/NCT04483739` | Registry record: phase 3 randomized, enrollment 302, start 2020-09-25, primary completion 2025-07-31, completion 2032-12-31, sponsor European Myeloma Network B.V., primary outcome MRD negativity after ASCT consolidation by NGS |
+| Europe PMC full text XML — PMC12003169 (CEPHEUS, Nat Med 2025) | `ebi.ac.uk/europepmc/webservices/rest/PMC12003169/fullTextXML` | Full text (CC BY 4.0): 395 randomized TIE/TDE NDMM (D-VRd 197, VRd 198), enrollment 11 Dec 2018–7 Oct 2019; data cutoff 7 May 2024; median follow-up 58.7 months. MRD 10⁻⁵ 60.9% vs 39.4% (OR 2.37, 1.58–3.55); 10⁻⁶ 46.2% vs 27.3% (OR 2.24, 1.48–3.40); sustained MRD ≥12 mo 48.7% vs 26.3% (OR 2.63, 1.73–4.00); PFS HR 0.57 (0.41–0.79), median NR vs 52.6 months; ≥CR 81.2% vs 61.6% (OR 2.73); OS HR 0.85 (0.58–1.24), 51 vs 60 deaths incl. 24 COVID-19; safety table; high-risk 25 (12.7%) vs 27 (13.6%), 23/22 indeterminate, subgroup effects qualitative only |
+| PubMed abstract — PMID 39910273 (CEPHEUS, Nat Med 2025) | NCBI E-utilities `efetch` (plain text) | Cross-check of abstract values and NCT03652064 |
+
 ## Retrieved but not used for rows
 
 - Europe PMC search records (metadata only) for related publications (e.g. PERSEUS 5-year update/quality-of-life, plain-language summaries, systematic reviews, meta-analyses). Not primary evidence for this seed; not entered.
@@ -42,6 +47,10 @@ What was retrieved, from where, and what failed. Every row in `data/outcomes.jso
 | GMMG-HD7 Data Supplement / statistical analysis plan | Not retrieved | Cannot resolve the 1q definition discrepancy between JCO 2025 footnote and EHA 2022 abstract |
 | GMMG-HD7 safety data | Not in JCO 2025 Part 1 final text (refers to prior interim) | No safety rows for HD7 |
 | GMMG-HD7 ClinicalTrials.gov results | Not queried for posted results in this pass | Not assumed to exist |
+| ClinicalTrials.gov record for CEPHEUS (NCT03652064) | Not queried this sprint | Registry fields not verified; NCT taken from the paper. Query next pass |
+| CEPHEUS author correction (Nat Med 2025;31:1366; PMC12003187) | Not retrieved | Not checked for affected values |
+| IsKia high-risk subgroup figures (Fig 2, Fig 3) and Extended Data Tables 3–4 | Images not digitized | Text rates captured; exact subgroup ORs/CIs and numeric IMWG high-risk estimates not extracted |
+| IsKia PFS and OS | Not evaluable / not reported | PFS: 58 events, 4-year 80% both arms; no HR. OS not in retrieved text |
 
 ## Method notes
 

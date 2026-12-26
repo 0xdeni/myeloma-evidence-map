@@ -88,6 +88,8 @@ h2.view-title { font-size: 21px; margin: 4px 0; color: var(--navy); }
 .trial-hd7 { background: #efe7ff; color: #5b34a6; }
 .trial-concept { background: #dff5ef; color: #0d6a56; }
 .trial-muknine { background: #fde8d6; color: #8a3f0f; }
+.trial-iskia { background: #e8f4d9; color: #3f6212; }
+.trial-cepheus { background: #ffe5e7; color: #931f2f; }
 .trial-other { background: #eef2f8; color: #4c5c75; }
 .chip-tier { background: #eef2f8; color: #4c5c75; font-weight: 600; }
 .claim-chip { background: #f3f5f9; color: #51607a; font-weight: 600; }

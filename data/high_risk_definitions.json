@@ -201,6 +201,143 @@
         "missing_information": "UHiR requires ≥2 risk markers, a GEP signature, or plasma cell leukaemia; CGS requires any one of four criteria. Copy-number thresholds, clonal fraction, TP53 status, and monoallelic vs biallelic del(1p) are not specified in the retrieved abstracts."
       },
       "notes": "Definition from the primary publication abstracts; full text not retrieved (JCO 2023 non-OA; Lancet Oncol 2026 open access, full text not retrieved). Includes plasma cell leukaemia. The trial uses 'ultra-high-risk' (UHiR), not the CGS term 'high-risk'."
+    },
+    {
+      "def_id": "ISKIA-DEF-IMWG",
+      "trial_id": "EMN24 IsKia",
+      "snapshot_id": "ISKIA-NATMED-2026",
+      "definition_status": "verbatim",
+      "verbatim_definition": "high risk (presence of t(4;14) and/or t(14;16) and/or del(17p)) versus standard risk or missing (none of these abnormalities)",
+      "locator": "Methods, Randomization and masking",
+      "additional_definition_quote": {
+        "verbatim_definition": "high-risk cytogenetics per IMWG criteria (defined as the presence of t(4;14), t(14;16) or del(17p))",
+        "locator": "Methods, Outcomes"
+      },
+      "structured_flags": {
+        "standalone_any_of": ["t(4;14)", "t(14;16)", "del(17p)"],
+        "requires_combination": false,
+        "iss_required": false,
+        "gain_1q": "not in this IMWG definition; counted only in the separate HRCA count",
+        "amp_1q": "not in this IMWG definition; counted only in the separate HRCA count",
+        "del17p_clonal_fraction": "not specified",
+        "tp53_mutation": "not mentioned",
+        "del_1p32": "not mentioned",
+        "separate_ultra_high_risk": true
+      },
+      "baseline_counts": {
+        "quote": "Cytogenetic risk as per IMWG: Standard risk 115 (82) | 113 (81); High risk 25 (18) | 26 (19); Missing 11 | 12.",
+        "locator": "Table 1, Patient characteristics (Isa-KRd n=151 | KRd n=151)",
+        "by_arm": [
+          {"arm_id": "ISKIA-B", "n": 151, "standard_risk": 115, "high_risk": 25, "missing": 11},
+          {"arm_id": "ISKIA-A", "n": 151, "standard_risk": 113, "high_risk": 26, "missing": 12}
+        ]
+      },
+      "cgs_mapping": {
+        "status": "not_directly_comparable",
+        "missing_information": "IMWG high-risk uses t(4;14), t(14;16), or del(17p) alone, without del(17p) clonal fraction, TP53 mutation, del(1p32), 1q+, or beta2-microglobulin criteria. Not equivalent to CGS."
+      },
+      "notes": "Used for randomization stratification and IMWG subgroup reporting. The trial separately reports an exploratory modified IMS/IMWG approximation (ISKIA-DEF-MODIFIED-IMS-IMWG) and HRCA-count subgroups (ISKIA-DEF-HRCA-COUNT)."
+    },
+    {
+      "def_id": "ISKIA-DEF-HRCA-COUNT",
+      "trial_id": "EMN24 IsKia",
+      "snapshot_id": "ISKIA-NATMED-2026",
+      "definition_status": "verbatim",
+      "verbatim_definition": "1 HRCA was defined as the presence of one of the following HRCA: del(17p13.1), t(4;14) (p16.3;q32.3), t(14;16) (q32.3;q23), gain(1q21) or amp(1q21); 2+ HRCA was defined as the presence of at least two HRCA",
+      "locator": "Methods, Outcomes",
+      "structured_flags": {
+        "standalone_any_of": ["del(17p13.1)", "t(4;14)", "t(14;16)", "gain(1q21) or amp(1q21)"],
+        "requires_combination": "2+ HRCA = at least two of the listed HRCA",
+        "ultra_high_risk_definition": "2+ HRCA",
+        "iss_required": false,
+        "gain_1q": "counted; copy-number threshold not specified (gain(1q21) or amp(1q21))",
+        "amp_1q": "counted; copy-number threshold not specified",
+        "del17p_clonal_fraction": "not specified",
+        "tp53_mutation": "not mentioned",
+        "del_1p32": "not mentioned",
+        "separate_ultra_high_risk": true
+      },
+      "baseline_counts": {
+        "quote": "Cytogenetic risk: 0 versus 1 versus 2+ HRCA: 0 HRCA 78 (56) | 75 (54); 1 HRCA 49 (35) | 49 (35); 2+ HRCA 13 (9) | 15 (11); Missing 11 | 12.",
+        "locator": "Table 1, Patient characteristics (Isa-KRd n=151 | KRd n=151)",
+        "by_arm": [
+          {"arm_id": "ISKIA-B", "n": 151, "zero_HRCA": 78, "one_HRCA": 49, "two_plus_HRCA": 13, "missing": 11},
+          {"arm_id": "ISKIA-A", "n": 151, "zero_HRCA": 75, "one_HRCA": 49, "two_plus_HRCA": 15, "missing": 12}
+        ]
+      },
+      "cgs_mapping": {
+        "status": "not_directly_comparable",
+        "missing_information": "HRCA count treats gain/amp1q21 as a standalone HRCA and 2+ as ultra-high-risk; CGS uses 1q+ only within specific combinations. Copy-number thresholds are not stated."
+      },
+      "notes": "Exploratory post hoc subgroup. The 2+ HRCA subgroup is small (13 Isa-KRd, 15 KRd)."
+    },
+    {
+      "def_id": "ISKIA-DEF-MODIFIED-IMS-IMWG",
+      "trial_id": "EMN24 IsKia",
+      "snapshot_id": "ISKIA-NATMED-2026",
+      "definition_status": "verbatim",
+      "verbatim_definition": "we defined high risk as per modified IMS/IMWG Consensus Recommendations as the presence of at least one of these abnormalities: (1) del(17p) with a cut-off of >20% clonal fraction; (2) an IgH translocation including t(4;14) or t(14;16) along with 1q+ and/or del(1p32); (3) del(1p32) along with 1q+; and (4) β2 microglobulin ≥5.5 mg l-1 with normal creatinine (<1.2 mg dl-1).",
+      "locator": "Methods, Outcomes",
+      "additional_definition_quote": {
+        "verbatim_definition": "As data on t(14;20), TP53 mutations and differentiation between monoallelic versus biallelic del(1p32) were not available for the current analyses...",
+        "locator": "Methods, Outcomes"
+      },
+      "structured_flags": {
+        "criteria": ["del(17p) with clonal fraction >20%", "t(4;14) or t(14;16) + 1q+ and/or del(1p32)", "del(1p32) + 1q+", "beta2-microglobulin >=5.5 mg/L with creatinine <1.2 mg/dL"],
+        "requires_combination": false,
+        "iss_required": false,
+        "del17p_clonal_fraction": ">20%",
+        "tp53_mutation": "NOT available in this analysis",
+        "t_14_20": "NOT available in this analysis",
+        "del_1p32": "included; monoallelic vs biallelic not distinguished",
+        "gain_1q": "1q+ used with IgH translocation or del(1p32); copy-number threshold not stated",
+        "separate_ultra_high_risk": false
+      },
+      "baseline_counts": {
+        "quote": "Risk as per modified IMS/IMWG criteria: Standard risk 107 (76) | 106 (75); High risk 34 (24) | 35 (25); Missing 10 | 10.",
+        "locator": "Table 1, Patient characteristics (Isa-KRd n=151 | KRd n=151)",
+        "by_arm": [
+          {"arm_id": "ISKIA-B", "n": 151, "standard_risk": 107, "high_risk": 34, "missing": 10},
+          {"arm_id": "ISKIA-A", "n": 151, "standard_risk": 106, "high_risk": 35, "missing": 10}
+        ]
+      },
+      "cgs_mapping": {
+        "status": "modified_approximation_not_full_cgs",
+        "missing_information": "Not the full 2025 IMS/IMWG CGS: t(14;20), TP53 mutation status, and monoallelic vs biallelic del(1p32) were unavailable. Uses the same four conceptual criteria as CGS, modified accordingly. Exploratory and not prespecified in the protocol."
+      },
+      "notes": "Closest approximation to CGS in this randomized trial's reported high-risk outcomes. Small high-risk subgroup (34 Isa-KRd, 35 KRd). The label 'high risk as per modified IMS/IMWG criteria' is the trial's own wording."
+    },
+    {
+      "def_id": "CEPHEUS-DEF-IMWG",
+      "trial_id": "CEPHEUS",
+      "snapshot_id": "CEPHEUS-NATMED-2025",
+      "definition_status": "verbatim",
+      "verbatim_definition": "High risk was defined as the presence of del(17p), t(4;14) and/or t(14;16).",
+      "locator": "Table 1, footnote g",
+      "structured_flags": {
+        "standalone_any_of": ["del(17p)", "t(4;14)", "t(14;16)"],
+        "requires_combination": false,
+        "iss_required": false,
+        "gain_1q": "not in this definition",
+        "amp_1q": "not mentioned",
+        "del17p_clonal_fraction": "not specified",
+        "tp53_mutation": "not mentioned",
+        "del_1p32": "not mentioned",
+        "separate_ultra_high_risk": false
+      },
+      "baseline_counts": {
+        "quote": "Cytogenetic risk profile, no. (%): Standard risk 149 (75.6) | 149 (75.3); High risk 25 (12.7) | 27 (13.6); Indeterminate 23 (11.7) | 22 (11.1).",
+        "locator": "Table 1, Demographic and clinical characteristics in the intention-to-treat population (D-VRd n=197 | VRd n=198); footnotes g,h",
+        "by_arm": [
+          {"arm_id": "CEPHEUS-B", "n": 197, "standard_risk": 149, "high_risk": 25, "indeterminate": 23},
+          {"arm_id": "CEPHEUS-A", "n": 198, "standard_risk": 149, "high_risk": 27, "indeterminate": 22}
+        ]
+      },
+      "cgs_mapping": {
+        "status": "not_directly_comparable",
+        "missing_information": "FISH-based IMWG definition (del(17p), t(4;14), t(14;16)); no del(17p) clonal fraction, TP53 status, del(1p32), 1q+, or beta2-microglobulin criteria. Not equivalent to CGS."
+      },
+      "notes": "11.7%/11.1% of patients had indeterminate cytogenetic risk (missing or unevaluable samples). High-risk subgroup treatment effects are described as 'generally consistent' in text but exact estimates are only in Extended Data figures (not extracted)."
     }
   ]
 }

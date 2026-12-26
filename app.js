@@ -13,8 +13,8 @@
     ledgerMd: ''
   };
 
-  var TRIAL_SLUG = { 'PERSEUS': 'perseus', 'GMMG-HD7': 'hd7', 'GMMG-CONCEPT': 'concept', 'MUKnine OPTIMUM': 'muknine' };
-  var TRIAL_ORDER = { 'PERSEUS': 0, 'GMMG-HD7': 1, 'GMMG-CONCEPT': 2, 'MUKnine OPTIMUM': 3 };
+  var TRIAL_SLUG = { 'PERSEUS': 'perseus', 'GMMG-HD7': 'hd7', 'GMMG-CONCEPT': 'concept', 'MUKnine OPTIMUM': 'muknine', 'EMN24 IsKia': 'iskia', 'CEPHEUS': 'cepheus' };
+  var TRIAL_ORDER = { 'PERSEUS': 0, 'GMMG-HD7': 1, 'GMMG-CONCEPT': 2, 'MUKnine OPTIMUM': 3, 'EMN24 IsKia': 4, 'CEPHEUS': 5 };
 
   var ENDPOINT_LABEL = {
     PFS: 'Progression-free survival (PFS)',
@@ -28,8 +28,10 @@
     sustained_MRD_negative_12m: 'Sustained MRD negativity (≥12 months)',
     grade_3_4_neutropenia: 'Grade 3/4 neutropenia',
     grade_3_4_thrombocytopenia: 'Grade 3/4 thrombocytopenia',
+    grade_3_4_infection: 'Grade 3/4 infection',
     serious_AE: 'Serious adverse events',
     safety_composite: 'Safety composite',
+    treatment_discontinuation_AE: 'Treatment discontinuation due to AE',
     response_composite: 'Response composite',
     survival_benefit: 'Survival benefit (subgroup consistency)'
   };
@@ -47,6 +49,7 @@
     overall: 'Overall population',
     cgs_high_risk: 'CGS high-risk',
     cgs_standard_risk: 'CGS standard-risk',
+    modified_high_risk: 'Modified IMS/IMWG high-risk (not full CGS)',
     high_risk: 'High-risk subgroup (trial definition)',
     ultra_high_risk: 'Ultra-high-risk (≥2 aberrations)',
     high_risk_feature: 'Single high-risk feature',
@@ -63,7 +66,7 @@
     descriptive_only: 'Descriptive only'
   };
 
-  var SUBGROUP_ORDER = ['overall', 'cgs_high_risk', 'cgs_standard_risk', 'high_risk', 'ultra_high_risk', 'high_risk_feature', 'cohort_TE', 'cohort_TNE', 'sustained_mrd_negative'];
+  var SUBGROUP_ORDER = ['overall', 'cgs_high_risk', 'cgs_standard_risk', 'modified_high_risk', 'high_risk', 'ultra_high_risk', 'high_risk_feature', 'cohort_TE', 'cohort_TNE', 'sustained_mrd_negative'];
 
   function esc(value) {
     return String(value == null ? '' : value)
@@ -234,15 +237,15 @@
     var el = document.getElementById('view-map');
     if (!el) return;
     var pending = state.outcomes.filter(function (o) { return o.review_status !== 'reviewed'; }).length;
-    var cgsRows = state.outcomes.filter(function (o) { return o.subgroup && /^cgs_/.test(o.subgroup.type); }).length;
+    var cgsRows = state.outcomes.filter(function (o) { return o.subgroup && ['cgs_high_risk', 'cgs_standard_risk', 'modified_high_risk', 'high_risk', 'ultra_high_risk', 'high_risk_feature'].indexOf(o.subgroup.type) !== -1; }).length;
     var focus = state.outcomes.filter(function (o) {
-      return o.subgroup && ['cgs_high_risk', 'cgs_standard_risk', 'high_risk', 'ultra_high_risk', 'high_risk_feature'].indexOf(o.subgroup.type) !== -1;
+      return o.subgroup && ['cgs_high_risk', 'cgs_standard_risk', 'modified_high_risk', 'high_risk', 'ultra_high_risk', 'high_risk_feature'].indexOf(o.subgroup.type) !== -1;
     });
 
     var html = '<div class="stat-grid">' +
       '<div class="stat"><div class="stat-n">' + state.trials.length + '</div><div class="stat-l">trials curated</div></div>' +
       '<div class="stat"><div class="stat-n">' + state.outcomes.length + '</div><div class="stat-l">outcome rows</div></div>' +
-      '<div class="stat"><div class="stat-n">' + cgsRows + '</div><div class="stat-l">CGS subgroup rows</div></div>' +
+      '<div class="stat"><div class="stat-n">' + cgsRows + '</div><div class="stat-l">high-risk / CGS rows</div></div>' +
       '<div class="stat"><div class="stat-n">' + pending + '</div><div class="stat-l">pending clinical review</div></div>' +
       '</div>';
 

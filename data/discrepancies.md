@@ -87,10 +87,33 @@ Running ledger. Anything that contradicts, corrects, or was not verifiable is re
 - Follow-up differs: 71.1 months (IQR 66.9–77.7) vs 117.8 months (98.3–128.6).
 - Status: not a discrepancy; a design caveat recorded on every MUKnine row (`claim_type: externally_controlled_comparison`). HRs 0.32/0.43/0.26 are not randomized treatment effects.
 
+## Later additions (sprint 3): EMN24 IsKia and CEPHEUS
+
+**D-013 — IsKia "modified IMS/IMWG" is not full 2025 CGS.**
+- Paper: "we defined high risk as per modified IMS/IMWG Consensus Recommendations as the presence of at least one of these abnormalities: (1) del(17p) with a cut-off of >20% clonal fraction; (2) an IgH translocation including t(4;14) or t(14;16) along with 1q+ and/or del(1p32); (3) del(1p32) along with 1q+; and (4) β2 microglobulin ≥5.5 mg l-1 with normal creatinine (<1.2 mg dl-1)." Also: "As data on t(14;20), TP53 mutations and differentiation between monoallelic versus biallelic del(1p32) were not available for the current analyses..."
+- Status: an approximation to CGS, missing TP53, t(14;20) and mono/biallelic del(1p32); exploratory, not prespecified in the protocol. Stored as `ISKIA-DEF-MODIFIED-IMS-IMWG`; never label these patients as full CGS high-risk.
+
+**D-014 — IsKia 1q copy-number thresholds undefined.**
+- HRCA count: "gain(1q21) or amp(1q21)" — no copy-number threshold. Modified IMS/IMWG: "1q+" — threshold not stated. The CGS reference defines gain = 3 copies, amp ≥4 copies.
+- Status: open. Check protocol/supplement. Rows using 2+ HRCA do not equate it to CGS 1q+.
+
+**D-015 — CEPHEUS high-risk subgroup and missingness.**
+- Table 1: high risk 25 (12.7%) vs 27 (13.6%); indeterminate 23 (11.7%) vs 22 (11.1%) (missing or unevaluable samples; footnote h). Footnote g: "High risk was defined as the presence of del(17p), t(4;14) and/or t(14;16)."
+- Text says PFS and MRD treatment effects were "generally consistent" across prespecified subgroups (Extended Data Figs 1 and 3); no subgroup estimates in text. Rows CEPHEUS-010 and -011 are qualitative only.
+- Also open: author correction (Nat Med 2025;31:1366; PMC12003187) not checked; registry record not separately queried (NCT03652064 taken from the paper).
+
+**D-016 — CEPHEUS comparator is not lenalidomide alone.**
+- CEPHEUS: D-VRd x8 then D-Rd vs VRd x8 then Rd until progression. This differs from PERSEUS (VRd then R maintenance) and from MAIA (D-Rd vs Rd). Recorded on CEPHEUS arm labels and the PFS row note; regimen normalization must not collapse the two.
+
+**D-017 — IsKia PFS not evaluable at this cutoff.**
+- "At the current follow-up, the number of events (progressive disease (PD)/death) was 58, and the 4-year PFS was 80% across both arms. The current number of events does not yet allow for an evaluation of the PFS comparison ... according to the trial Redacted Statistical Analysis Plan." Stored as not_estimable in ISKIA-008. Not a discrepancy; prevents over-reading an immature endpoint.
+
 ## Source-access notes (see extraction_log.md for full table)
 
 - NEJM full text (PERSEUS): HTTP 403; NEJM protocol thresholds and per-arm subgroup detail remain unretrieved.
 - ascopubs.org: abstract 7505 retrieved after the user passed the Cloudflare check in the shared browser; other ASCO pages not attempted.
 - MUKnine OPTIMUM: abstracts retrieved via PubMed; Lancet Oncol 2026 full text (CC BY 4.0) not yet parsed; JCO 2023 full text subscription only.
 - CGS consensus: PMC HTML full text and PubMed abstract retrieved; Europe PMC full-text XML returned HTTP 500; erratum not checked.
+- EMN24 IsKia: PMC13190300 full-text XML retrieved (Nat Med 2026;32(5):1773-1782, CC BY 4.0); ClinicalTrials.gov NCT04483739 record retrieved.
+- CEPHEUS: PMC12003169 full-text XML retrieved (Nat Med 2025;31(4):1195-1202, CC BY 4.0); registry record not queried; author correction PMC12003187 not checked.
 - Europe PMC full-text XML for PMC13178181 and PMC7993167: timed out.

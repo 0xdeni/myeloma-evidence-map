@@ -136,12 +136,50 @@
         "1q+ definition (gain 3 copies vs amp ≥4 copies) and NGS-based TP53 method recorded from Table 1 footnotes",
         "erratum PMC13470823 not yet checked"
       ]
+    },
+    {
+      "review_id": "R-010",
+      "scope": "EMN24 IsKia rows ISKIA-001 to ISKIA-018 and definitions ISKIA-DEF-IMWG, ISKIA-DEF-HRCA-COUNT, ISKIA-DEF-MODIFIED-IMS-IMWG",
+      "source_snapshot": "ISKIA-NATMED-2026",
+      "clinical_reviewer": null,
+      "statistical_reviewer": null,
+      "status": "pending",
+      "checks": [
+        "quotes match PMC13190300 (Nat Med 2026;32:1773-1782)",
+        "overall MRD 10^-5 post-consolidation: 116/151 (77%) vs 101/151 (67%), OR 1.67 (1.00-2.80), P=0.049; 10^-6: 102 vs 72, OR 2.36 (1.47-3.79), P=0.0004",
+        "post-induction and post-ASCT MRD rates for both 10^-5 and 10^-6 transcribed correctly",
+        "1-year sustained 10^-6: 52% vs 38%, OR 1.82 (1.14-2.91), P=0.012; 10^-5 sustained 66% vs 59% from Table 2",
+        "PFS marked not_estimable: 58 events, 4-year PFS 80% both arms, no HR",
+        "high-risk subgroup rows: modified IMS/IMWG high-risk n=34 vs 35 (10^-5 74% vs 57%; 10^-6 68% vs 40%), 2+ HRCA n=13 vs 15 (10^-5 77% vs 53%; 10^-6 77% vs 27%), sustained 10^-6 modified high-risk 50% vs 26% (OR 2.84, 1.00-8.11), 2+ HRCA 62% vs 20% (OR 6.30, 1.11-35.66)",
+        "IMWG high-risk row marked qualitative only; exact ORs are figure-only",
+        "modified IMS/IMWG criteria correctly labelled NOT full CGS (no TP53, t(14;20), mono/biallelic del1p)",
+        "safety: grade 3-4 neutropenia 34% vs 18%; treatment-related SAEs 23% vs 21%; AE discontinuation 8% vs 7%"
+      ]
+    },
+    {
+      "review_id": "R-011",
+      "scope": "CEPHEUS rows CEPHEUS-001 to CEPHEUS-011 and definition CEPHEUS-DEF-IMWG",
+      "source_snapshot": "CEPHEUS-NATMED-2025",
+      "clinical_reviewer": null,
+      "statistical_reviewer": null,
+      "status": "pending",
+      "checks": [
+        "quotes match PMC12003169 (Nat Med 2025;31:1195-1202)",
+        "PFS HR 0.57 (0.41-0.79), P=0.0005; median PFS not reached vs 52.6 months; 54-month PFS 68.1% vs 49.5%",
+        "MRD 10^-5: 60.9% vs 39.4%, OR 2.37 (1.58-3.55), P<0.0001; 10^-6: 46.2% vs 27.3%, OR 2.24 (1.48-3.40), P=0.0001; sustained >=12 months: 48.7% vs 26.3%, OR 2.63 (1.73-4.00)",
+        ">=CR 81.2% vs 61.6%, OR 2.73 (1.71-4.34), P<0.0001",
+        "OS immature: HR 0.85 (0.58-1.24); 51 vs 60 deaths; 24 COVID-19 deaths (21.6%); sensitivity analyses noted",
+        "safety rows: grade 3/4 neutropenia 87/197 (44.2%) vs 58/195 (29.7%); thrombocytopenia 56/197 (28.4%) vs 39/195 (20.0%); grade 3/4 infection 79 (40.1%) vs 62 (31.8%) from Table 2",
+        "high-risk rows (CEPHEUS-010, -011) marked qualitative only; n 25 vs 27 from Table 1; 23/22 indeterminate",
+        "comparator is VRd then Rd until progression (not lenalidomide alone) noted on PFS row",
+        "author correction (PMC12003187) not yet checked"
+      ]
     }
   ],
   "summary": {
-    "total_outcome_rows": 48,
-    "by_trial": {"PERSEUS": 16, "GMMG-HD7": 16, "GMMG-CONCEPT": 10, "MUKnine OPTIMUM": 6},
+    "total_outcome_rows": 77,
+    "by_trial": {"PERSEUS": 16, "GMMG-HD7": 16, "GMMG-CONCEPT": 10, "MUKnine OPTIMUM": 6, "EMN24 IsKia": 18, "CEPHEUS": 11},
     "reviewed_rows": 0,
-    "pending_rows": 48
+    "pending_rows": 77
   }
 }
