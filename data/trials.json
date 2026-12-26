@@ -1,0 +1,323 @@
+{
+  "schema_version": "0.1.0",
+  "generated": "2026-12-26",
+  "disclaimer": "Research-use evidence curation. Not medical advice.",
+  "trials": [
+    {
+      "trial_id": "PERSEUS",
+      "aliases": ["EMN017", "PERSEUS/EMN017"],
+      "nct_id": "NCT03710603",
+      "eudract": "2018-002992-16",
+      "registry_title": "Daratumumab, VELCADE (Bortezomib), Lenalidomide and Dexamethasone Compared to VELCADE, Lenalidomide and Dexamethasone in Subjects With Previously Untreated Multiple Myeloma",
+      "official_title": "A Phase 3 Study Comparing Daratumumab, VELCADE (Bortezomib), Lenalidomide, and Dexamethasone (D-VRd) vs VELCADE, Lenalidomide, and Dexamethasone (VRd) in Subjects With Previously Untreated Multiple Myeloma Who Are Eligible for High-dose Therapy",
+      "disease": "Multiple myeloma",
+      "setting": "NDMM_TE",
+      "phase": "PHASE3",
+      "design": "Randomized, parallel-assignment, open-label (masking NONE), active-comparator",
+      "sponsor": "Stichting European Myeloma Network (funded by EMN in collaboration with Janssen Research and Development; per NEJM abstract)",
+      "registry_status": "ACTIVE_NOT_RECRUITING",
+      "registry_start_date": "2018-12-14",
+      "registry_primary_completion_date": "2023-08-01",
+      "registry_completion_date": "2029-11",
+      "registry_enrollment": 709,
+      "era_tag": "anti-CD38_quadruplet",
+      "arms": [
+        {
+          "arm_id": "PERSEUS-A",
+          "label": "VRd induction/consolidation then lenalidomide maintenance (control)",
+          "role": "comparator",
+          "regimen": ["bortezomib", "lenalidomide", "dexamethasone"],
+          "maintenance": ["lenalidomide"],
+          "n": 354
+        },
+        {
+          "arm_id": "PERSEUS-B",
+          "label": "Subcutaneous daratumumab + VRd induction/consolidation then daratumumab + lenalidomide maintenance (experimental)",
+          "role": "experimental",
+          "regimen": ["daratumumab (subcutaneous)", "bortezomib", "lenalidomide", "dexamethasone"],
+          "maintenance": ["daratumumab (subcutaneous)", "lenalidomide"],
+          "n": 355
+        }
+      ],
+      "primary_endpoint": "Progression-free survival",
+      "notes": "Registry arm description for Arm B adds an MRD-guided daratumumab stopping rule: MRD-negative subjects stop daratumumab after sustained MRD negativity for 12 months and at least 24 months of maintenance, and restart on MRD recurrence or confirmed loss of CR without progression. This should be considered when normalizing the maintenance regimen. High-risk definition and high-risk subgroup results not retrieved in this pass (NEJM full text HTTP 403).",
+      "sources": [
+        {
+          "snapshot_id": "PERSEUS-CTREG",
+          "type": "registry_record",
+          "citation": "ClinicalTrials.gov. NCT03710603 (PERSEUS). Retrieved via API v2, December 2026.",
+          "url": "https://clinicaltrials.gov/study/NCT03710603",
+          "data_cutoff": null,
+          "median_followup_months": null,
+          "access": "open",
+          "license": "ClinicalTrials.gov public record",
+          "retrieved": "December 2026",
+          "notes": "Record fields: status, dates, enrollment 709, phase 3, randomized, masking NONE, arms, eligibility criteria."
+        },
+        {
+          "snapshot_id": "PERSEUS-CTRES",
+          "type": "registry_results",
+          "citation": "ClinicalTrials.gov. NCT03710603 (PERSEUS) posted results. Retrieved via API v2, December 2026.",
+          "url": "https://clinicaltrials.gov/study/NCT03710603?tab=results",
+          "data_cutoff": null,
+          "median_followup_months": null,
+          "max_followup_months": 54.41,
+          "access": "open",
+          "license": "ClinicalTrials.gov public record",
+          "retrieved": "December 2026",
+          "notes": "Posted results; time frames state maximum follow-up 54.41 months. Cutoff date not stated in retrieved outcome fields."
+        },
+        {
+          "snapshot_id": "PERSEUS-NEJM-2024",
+          "type": "journal_article",
+          "citation": "Sonneveld P, Dimopoulos MA, Boccadoro M, et al. Daratumumab, Bortezomib, Lenalidomide, and Dexamethasone for Multiple Myeloma. N Engl J Med. 2024;390(4):301-313.",
+          "doi": "10.1056/NEJMoa2312054",
+          "pmid": "38084760",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38084760/",
+          "data_cutoff": null,
+          "median_followup_months": 47.5,
+          "access": "subscription; abstract publicly available via PubMed",
+          "license": "Copyright Massachusetts Medical Society",
+          "retrieved": "December 2026 (abstract via NCBI E-utilities)",
+          "notes": "Abstract retrieved. Full text HTTP 403 (not retrieved). Data cutoff date not stated in abstract; median follow-up 47.5 months."
+        },
+        {
+          "snapshot_id": "PERSEUS-ASCO-2026",
+          "type": "conference_abstract",
+          "citation": "Bertamini L, Terragna C, Bolli N, et al. New IMS/IMWG risk criteria by next-generation sequencing (NGS): Analysis of daratumumab benefit in both high- and standard-risk patients (pts) in the PERSEUS study. J Clin Oncol. 2026;44(16_suppl):7505. ASCO 2026 Annual Meeting I; published online May 27, 2026.",
+          "doi": "10.1200/JCO.2026.44.16_suppl.7505",
+          "url": "https://ascopubs.org/doi/10.1200/JCO.2026.44.16_suppl.7505",
+          "data_cutoff": null,
+          "median_followup_months": null,
+          "access": "free access (ASCO meeting abstract); retrieved December 2026 via the shared in-app browser after the user passed the browser check",
+          "license": "© 2026 American Society of Clinical Oncology",
+          "retrieved": "December 2026",
+          "notes": "Post-hoc NGS analysis of PERSEUS. UMA-NGS target panel on CD138+ bone marrow DNA; 434 of 709 patients had DNA available. Gives per-protocol classic FISH high-risk definition and CGS post-hoc classification; MEETING ABSTRACT ONLY (no full text)."
+        }
+      ]
+    },
+    {
+      "trial_id": "GMMG-HD7",
+      "aliases": ["GMMG HD7", "HD7"],
+      "nct_id": "NCT03617731",
+      "eudract": null,
+      "registry_title": "Trial on the Effect of Isatuximab to Lenalidomide/Bortezomib/Dexamethasone (RVd) Induction and Lenalidomide Maintenance in Patients With Newly Diagnosed Myeloma (GMMG HD7)",
+      "official_title": "A Randomized Phase III Trial Assessing the Benefit of the Addition of Isatuximab to Lenalidomide / Bortezomib / Dexamethasone (RVd) Induction and Lenalidomide Maintenance in Patients With Newly Diagnosed Multiple Myeloma",
+      "disease": "Multiple myeloma",
+      "setting": "NDMM_TE",
+      "phase": "PHASE3",
+      "design": "Randomized, open-label, multicenter, active-controlled; two-part trial with a second randomization to maintenance (lenalidomide alone vs isatuximab + lenalidomide)",
+      "sponsor": "University of Heidelberg Medical Center (registry); Heidelberg University Hospital (paper)",
+      "registry_status": "ACTIVE_NOT_RECRUITING",
+      "registry_start_date": "2018-10-18",
+      "registry_primary_completion_date": null,
+      "registry_completion_date": "2028-06",
+      "registry_enrollment": 662,
+      "era_tag": "anti-CD38_quadruplet",
+      "arms": [
+        {
+          "arm_id": "HD7-A",
+          "label": "RVd induction then ASCT; second randomization to lenalidomide or isatuximab + lenalidomide maintenance (control)",
+          "role": "comparator",
+          "regimen": ["lenalidomide", "bortezomib", "dexamethasone"],
+          "maintenance": ["lenalidomide +/- isatuximab (second randomization)"],
+          "n": 329
+        },
+        {
+          "arm_id": "HD7-B",
+          "label": "Isatuximab + RVd induction then ASCT; second randomization to lenalidomide or isatuximab + lenalidomide maintenance (experimental)",
+          "role": "experimental",
+          "regimen": ["isatuximab", "lenalidomide", "bortezomib", "dexamethasone"],
+          "maintenance": ["lenalidomide +/- isatuximab (second randomization)"],
+          "n": 331
+        }
+      ],
+      "primary_endpoint": "MRD negativity after induction (trial primary endpoint per earlier report); Part 1 final analysis reports PFS and updated MRD/response",
+      "notes": "NCT ID in an earlier plan draft (NCT03666000) was wrong; that identifier is an unrelated CAR-T study. Correct NCT03617731 verified from registry and paper. Data cutoff 31 Jan 2024. Median follow-up approximately 4 years (not given as an exact number in extracted text). Two high-risk definitions exist in different reports (JCO 2025 Table 1 footnote vs EHA 2022 abstract); see high_risk_definitions.json and discrepancies.md.",
+      "sources": [
+        {
+          "snapshot_id": "HD7-CTREG",
+          "type": "registry_record",
+          "citation": "ClinicalTrials.gov. NCT03617731 (GMMG-HD7). Retrieved via API v2, December 2026.",
+          "url": "https://clinicaltrials.gov/study/NCT03617731",
+          "data_cutoff": null,
+          "median_followup_months": null,
+          "access": "open",
+          "license": "ClinicalTrials.gov public record",
+          "retrieved": "December 2026",
+          "notes": "Located via API v2 query 'GMMG-HD7'. Enrollment 662; start 2018-10-18; completion 2028-06; sponsor University of Heidelberg Medical Center."
+        },
+        {
+          "snapshot_id": "HD7-JCO-2025",
+          "type": "journal_article",
+          "citation": "Mai EK, Bertsch U, Pozek E, et al. Isatuximab, Lenalidomide, Bortezomib, and Dexamethasone Induction Therapy for Transplant-Eligible Newly Diagnosed Multiple Myeloma: Final Part 1 Analysis of the GMMG-HD7 Trial. J Clin Oncol. 2025;43(11):1279-1288.",
+          "doi": "10.1200/JCO-24-02266",
+          "pmid": "39652594",
+          "pmcid": "PMC11974620",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11974620/",
+          "data_cutoff": "2024-01-31",
+          "median_followup_months": null,
+          "access": "open access",
+          "license": "CC BY-NC-ND 4.0",
+          "retrieved": "December 2026 (Europe PMC full-text XML)",
+          "notes": "Discussion states median follow-up 'approximately 4 years from the first random assignment'; no exact median reported in the retrieved text. Enrollment period 23 Oct 2018 to 22 Sep 2020."
+        },
+        {
+          "snapshot_id": "HD7-EHA-2022",
+          "type": "conference_abstract",
+          "citation": "Mai EK, Bertsch U, Fenk R, et al. P930: Isatuximab, lenalidomide, bortezomib and dexamethasone as induction therapy for newly-diagnosed multiple myeloma patients with high-risk cytogenetics: a subgroup analysis from the GMMG-HD7 trial. HemaSphere. 2022;6(Suppl):820-821.",
+          "doi": "10.1097/01.HS9.0000846588.94000.04",
+          "pmcid": "PMC9429267",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9429267/",
+          "data_cutoff": "2021-12",
+          "median_followup_months": null,
+          "access": "open access",
+          "license": "CC BY-NC-ND 4.0",
+          "retrieved": "December 2026 (Europe PMC full-text XML)",
+          "notes": "Conference abstract; earlier analysis with a different high-risk definition (includes gain1q21) and induction MRD endpoint. Do not pool with JCO 2025 rows."
+        }
+      ]
+    },
+    {
+      "trial_id": "GMMG-CONCEPT",
+      "aliases": ["GMMG CONCEPT", "CONCEPT"],
+      "nct_id": "NCT03104842",
+      "eudract": null,
+      "registry_title": "Evaluation iNduction, Consolidation and Maintenance Treatment With Isatuximab , Carfilzomib, LEnalidomide and Dexamethasone",
+      "official_title": "Clinical Phase II, Multicenter, Open-label Study Evaluating iNduction, Consolidation and Maintenance With Isatuximab (SAR650984), Carfilzomib, LEnalidomide and Dexamethasone (I-KRd) in Primary Diagnosed High-risk Multiple Myeloma paTients",
+      "disease": "Multiple myeloma",
+      "setting": "NDMM_HIGH_RISK",
+      "phase": "PHASE2",
+      "design": "Non-randomized, single-arm, open-label, multicenter (17 German sites); two cohorts by high-dose therapy eligibility (arm A transplant-eligible, arm B transplant-noneligible)",
+      "sponsor": "Universitätsklinikum Hamburg-Eppendorf (University Medical Center Hamburg-Eppendorf)",
+      "registry_status": "ACTIVE_NOT_RECRUITING",
+      "registry_start_date": "2017-08-15",
+      "registry_primary_completion_date": "2026-05",
+      "registry_completion_date": "2026-09",
+      "registry_enrollment": 246,
+      "era_tag": "anti-CD38_quadruplet",
+      "arms": [
+        {
+          "arm_id": "CONCEPT-A",
+          "label": "Transplant-eligible (arm A): Isa-KRd induction, HDT/ASCT, Isa-KRd consolidation, Isa-KR maintenance",
+          "role": "single_arm_cohort_TE",
+          "regimen": ["isatuximab", "carfilzomib", "lenalidomide", "dexamethasone"],
+          "maintenance": ["isatuximab", "carfilzomib", "lenalidomide"],
+          "n": 127
+        },
+        {
+          "arm_id": "CONCEPT-B",
+          "label": "Transplant-noneligible (arm B): Isa-KRd induction and consolidation with two additional Isa-KRd cycles instead of HDT/ASCT, then Isa-KR maintenance",
+          "role": "single_arm_cohort_TNE",
+          "regimen": ["isatuximab", "carfilzomib", "lenalidomide", "dexamethasone"],
+          "maintenance": ["isatuximab", "carfilzomib", "lenalidomide"],
+          "n": 26
+        }
+      ],
+      "primary_endpoint": "MRD negativity (<10^-5, next-generation flow) at end of consolidation",
+      "notes": "JCO 2024 reports first cohort: 153 enrolled (127 TE arm A, 26 TNE arm B); planned interim-analysis ITT population 125 (99 TE + 26 TNE). Trial amended in 2021 to recruit a second cohort of TE patients; registry enrollment 246 includes that amendment. Consecutive runs without randomized comparator. Registry enrollment differs from first-cohort paper count (see discrepancies.md).",
+      "sources": [
+        {
+          "snapshot_id": "CONCEPT-CTREG",
+          "type": "registry_record",
+          "citation": "ClinicalTrials.gov. NCT03104842 (GMMG-CONCEPT). Retrieved via API v2, December 2026.",
+          "url": "https://clinicaltrials.gov/study/NCT03104842",
+          "data_cutoff": null,
+          "median_followup_months": null,
+          "access": "open",
+          "license": "ClinicalTrials.gov public record",
+          "retrieved": "December 2026",
+          "notes": "Phase 2, non-randomized, enrollment 246, primary outcome MRD negativity."
+        },
+        {
+          "snapshot_id": "CONCEPT-JCO-2024",
+          "type": "journal_article",
+          "citation": "Leypoldt LB, Tichy D, Besemer B, et al. Isatuximab, Carfilzomib, Lenalidomide, and Dexamethasone for the Treatment of High-Risk Newly Diagnosed Multiple Myeloma. J Clin Oncol. 2024;42(1):26-37.",
+          "doi": "10.1200/JCO.23.01696",
+          "pmid": "37753960",
+          "pmcid": "PMC10730063",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10730063/",
+          "data_cutoff": "2022-12-01",
+          "median_followup_months": null,
+          "access": "open access",
+          "license": "CC BY-NC-ND 4.0",
+          "retrieved": "December 2026 (Europe PMC full-text XML)",
+          "notes": "Median follow-up: TE 44 months; TNE 33 months (PFS section and abstract). OS section states 35 months for TNE (internal inconsistency logged in discrepancies.md). Data cutoff 1 Dec 2022."
+        }
+      ]
+    },
+    {
+      "trial_id": "MUKnine OPTIMUM",
+      "aliases": ["OPTIMUM", "MUKnine", "MUK nine b", "OPTIMUM/MUKnine"],
+      "nct_id": "NCT03188172",
+      "eudract": null,
+      "registry_title": "MUK Nine b: OPTIMUM Treatment Protocol",
+      "official_title": "MUK Nine b: OPTIMUM. A Phase II Study Evaluating Optimised Combination of Biological Therapy in Newly Diagnosed High Risk Multiple Myeloma and Plasma Cell Leukaemia.",
+      "disease": "Multiple myeloma and plasma cell leukaemia",
+      "setting": "NDMM_HIGH_RISK",
+      "phase": "PHASE2",
+      "design": "Phase 2, single-arm, multicentre (UK; 22 centres in the 5-year report), externally controlled against molecularly matched Myeloma XI patients; molecular screening of transplant-eligible all-comers",
+      "sponsor": "University of Leeds (registry); funded by Myeloma UK, BMS, and Johnson & Johnson (2026 abstract)",
+      "registry_status": "UNKNOWN",
+      "registry_start_date": "2017-09-28",
+      "registry_primary_completion_date": "2025-10-01",
+      "registry_completion_date": "2026-05-31",
+      "registry_enrollment": 95,
+      "era_tag": "anti-CD38_quadruplet",
+      "arms": [
+        {
+          "arm_id": "MUKNINE-A",
+          "label": "Dara-CVRd induction, V-augmented ASCT, extended Dara-VRd/Dara-VR consolidation, Dara-R maintenance (single arm)",
+          "role": "single_arm",
+          "regimen": ["daratumumab", "cyclophosphamide", "bortezomib", "lenalidomide", "dexamethasone"],
+          "maintenance": ["daratumumab", "lenalidomide"],
+          "n": 107
+        }
+      ],
+      "primary_endpoint": "Progression-free survival (primary endpoint: 18-month PFS per 2026 abstract; previously reported)",
+      "notes": "High-risk-only (UHiR, including plasma cell leukaemia) population; not randomized. Enrollment discrepancies: registry 95; 2023 report 103 treated of 412 screened; 2026 report 108 recruited, 107 analyzed, with 120 matched external controls. Median follow-up: 71.1 months (OPTIMUM) vs 117.8 months (Myeloma XI) in 2026. Registry status UNKNOWN at retrieval; 2026 abstract describes trial as active (not recruiting) with ongoing follow-up.",
+      "sources": [
+        {
+          "snapshot_id": "MUKNINE-CTREG",
+          "type": "registry_record",
+          "citation": "ClinicalTrials.gov. NCT03188172 (MUK Nine b: OPTIMUM Treatment Protocol). Retrieved via API v2, December 2026.",
+          "url": "https://clinicaltrials.gov/study/NCT03188172",
+          "data_cutoff": null,
+          "median_followup_months": null,
+          "access": "open",
+          "license": "ClinicalTrials.gov public record",
+          "retrieved": "December 2026",
+          "notes": "Phase 2, allocation NA, enrollment 95, primary outcome PFS, start 2017-09-28, primary completion 2025-10-01, completion 2026-05-31, sponsor University of Leeds."
+        },
+        {
+          "snapshot_id": "MUKNINE-JCO-2023",
+          "type": "journal_article",
+          "citation": "Kaiser MF, Hall A, Walker K, et al. Daratumumab, Cyclophosphamide, Bortezomib, Lenalidomide, and Dexamethasone as Induction and Extended Consolidation Improves Outcome in Ultra-High-Risk Multiple Myeloma. J Clin Oncol. 2023;41(23):3945-3955.",
+          "doi": "10.1200/JCO.22.02567",
+          "pmid": "37315268",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37315268/",
+          "data_cutoff": null,
+          "median_followup_months": 30,
+          "access": "subscription; abstract retrieved via PubMed",
+          "license": "© American Society of Clinical Oncology",
+          "retrieved": "December 2026 (abstract via NCBI E-utilities)",
+          "notes": "Primary report abstract: 30 months' follow-up; Bayesian comparison against external Myeloma XI control. Full text not retrieved. Median follow-up field here reflects the abstract's 'At 30 months' follow-up'."
+        },
+        {
+          "snapshot_id": "MUKNINE-LANCET-2026",
+          "type": "journal_article",
+          "citation": "Kaiser MF, Phillip RH, Brown SR, et al. Induction and extended consolidation with daratumumab, cyclophosphamide, bortezomib, lenalidomide, and dexamethasone in patients with high-risk multiple myeloma (OPTIMUM/MUKnine): 5-year follow-up of a multicentre, externally controlled, phase 2 trial. Lancet Oncol. 2026;27(10):1271-1282.",
+          "doi": "10.1016/S1470-2045(26)00286-X",
+          "pmid": "42705255",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42705255/",
+          "data_cutoff": null,
+          "median_followup_months": 71.1,
+          "access": "Open Access (CC BY 4.0 per abstract); abstract retrieved via PubMed; full text not retrieved",
+          "license": "CC BY 4.0",
+          "retrieved": "December 2026 (abstract via NCBI E-utilities)",
+          "notes": "5-year follow-up: 107 analyzed, 120 genetically matched external controls; median follow-up 71.1 months (IQR 66.9–77.7) vs 117.8 months (98.3–128.6)."
+        }
+      ]
+    }
+  ]
+}

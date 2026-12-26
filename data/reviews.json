@@ -1,0 +1,147 @@
+{
+  "schema_version": "0.1.0",
+  "generated": "2026-12-26",
+  "status_note": "Nothing in the seed has been reviewed by a clinician or biostatistician. Every outcome row has review_status = pending. Rows should not be shown publicly as verified until the reviews below are signed off.",
+  "review_queue": [
+    {
+      "review_id": "R-001",
+      "scope": "PERSEUS rows derived from the NEJM 2024 abstract (PERSEUS-001, -003, -006, -007, -008, -009)",
+      "source_snapshot": "PERSEUS-NEJM-2024",
+      "clinical_reviewer": null,
+      "statistical_reviewer": null,
+      "status": "pending",
+      "checks": [
+        "quotes match the PubMed abstract",
+        "numbers transcribed correctly (48-month PFS 84.3 vs 67.7; HR 0.42, 95% CI 0.30-0.59; CR 87.9 vs 70.1; MRD 75.2 vs 47.5; deaths 34 vs 44; neutropenia 62.1 vs 51.0; thrombocytopenia 29.1 vs 17.3; serious AEs 57.0 vs 49.3)",
+        "no OS benefit implied from immature death counts",
+        "confidence intervals in PERSEUS-003 match the registry (not the abstract) and are labeled"
+      ]
+    },
+    {
+      "review_id": "R-002",
+      "scope": "PERSEUS rows derived from ClinicalTrials.gov posted results (PERSEUS-002, -004, -005)",
+      "source_snapshot": "PERSEUS-CTRES",
+      "clinical_reviewer": null,
+      "statistical_reviewer": null,
+      "status": "pending",
+      "checks": [
+        "counts 267/355 and 168/354 reproduce 75.2% and 47.5%",
+        "MRD composite definition (NGS <=10^-5 plus CR or better) accurately quoted",
+        "registry time frame (max follow-up 54.41 months) recorded; cutoff date marked unknown",
+        "ORR row is not presented as superiority evidence"
+      ]
+    },
+    {
+      "review_id": "R-003",
+      "scope": "GMMG-HD7 rows derived from J Clin Oncol 2025 full text (HD7-001 to HD7-010)",
+      "source_snapshot": "HD7-JCO-2025",
+      "clinical_reviewer": null,
+      "statistical_reviewer": null,
+      "status": "pending",
+      "checks": [
+        "quotes match PMC11974620",
+        "n and numerators: MRD 219/331 vs 157/329; CR 144/331 vs 112/329; CR+MRD 126/331 vs 85/329",
+        "high-risk subgroup rows are marked not_demonstrated (not zero effect) and underpowered caveat is present",
+        "PFS HR 0.70 (0.52-0.95), P=.0184; WRSE P=.016; multivariable HR 0.61 (0.45-0.83)",
+        "no safety claim from this paper"
+      ]
+    },
+    {
+      "review_id": "R-004",
+      "scope": "GMMG-HD7 rows derived from the EHA 2022 abstract (HD7-011 to HD7-016)",
+      "source_snapshot": "HD7-EHA-2022",
+      "clinical_reviewer": null,
+      "statistical_reviewer": null,
+      "status": "pending",
+      "checks": [
+        "quotes match PMC9429267",
+        "ORs and CIs: overall 1.82 (1.33-2.48); high-risk 1.70 (1.04-2.79); ultra-high 1.63 (0.67-3.99); gain1q21 1.69 (0.98-2.92); del17p 2.33 (0.82-6.88); t(4;14) 1.53 (0.58-4.06)",
+        "definition discrepancy vs JCO 2025 is flagged and not resolved here",
+        "conference-abstract status and earlier cutoff (Dec 2021) are visible"
+      ]
+    },
+    {
+      "review_id": "R-005",
+      "scope": "GMMG-CONCEPT rows (CONCEPT-001 to CONCEPT-010)",
+      "source_snapshot": "CONCEPT-JCO-2024",
+      "clinical_reviewer": null,
+      "statistical_reviewer": null,
+      "status": "pending",
+      "checks": [
+        "quotes match PMC10730063",
+        "denominators: MRD end of consolidation TE 63/93, TNE 13/24; ITT TE 99, TNE 26",
+        "subgroup Cox rows marked prognostic_association, not treatment effect",
+        "TNE follow-up inconsistency (33 vs 35 months) noted",
+        "safety percentages and cardiac event counts transcribed correctly"
+      ]
+    },
+    {
+      "review_id": "R-006",
+      "scope": "High-risk definition mapping and CGS comparability",
+      "source_snapshot": "all definitions",
+      "clinical_reviewer": null,
+      "statistical_reviewer": null,
+      "status": "pending",
+      "checks": [
+        "verbatim definitions match sources",
+        "structured flags accurately reflect thresholds (del17p >10% vs >20%, amp vs gain, ISS gating)",
+        "CGS mapping status (not_directly_comparable / unknown) is correct",
+        "no trial patient is assigned to CGS high-risk without required variables"
+      ]
+    },
+    {
+      "review_id": "R-007",
+      "scope": "PERSEUS rows derived from ASCO 2026 abstract 7505 (PERSEUS-010 to PERSEUS-016) and definition PERSEUS-DEF-ASCO2026",
+      "source_snapshot": "PERSEUS-ASCO-2026",
+      "clinical_reviewer": null,
+      "statistical_reviewer": null,
+      "status": "pending",
+      "checks": [
+        "quotes match the ASCO 2026 abstract text",
+        "434/709 NGS-evaluable; 152/434 (35%) CGS high-risk; reclassification 17% SR->HR and 4% HR->SR",
+        "PFS adjusted HR 0.54 (0.31-0.95), P=0.039 in CGS high-risk; 0.38 (0.20-0.73), P=0.001 in CGS standard-risk; adjustment for ISS, LDH, age >65",
+        "MRD negativity at 10^-6: 56% vs 26% (P=0.0003) high-risk; 67% vs 39% (P=0.0001) standard-risk; 10^-6 not comparable to 10^-5 primary report",
+        "sustained MRD negativity >=12 months (+/-1 mo) at 10^-6: 41% vs 19% and 57% vs 24% (both P<0.0001)",
+        "per-arm subgroup n and absolute PFS not reported; meeting abstract only; post-hoc analysis; not pooled with NEJM rows",
+        "sustained-MRD PFS association row (PERSEUS-016) correctly marked prognostic_association, not treatment effect"
+      ]
+    },
+    {
+      "review_id": "R-008",
+      "scope": "MUKnine OPTIMUM rows derived from JCO 2023 and Lancet Oncol 2026 abstracts (MUKNINE-001 to MUKNINE-006) and definition MUKNINE-DEF-JCO2023",
+      "source_snapshot": "MUKNINE-JCO-2023; MUKNINE-LANCET-2026",
+      "clinical_reviewer": null,
+      "statistical_reviewer": null,
+      "status": "pending",
+      "checks": [
+        "quotes match the PubMed abstracts",
+        "design labelled externally_controlled (NOT randomized) on every row; comparator is Myeloma XI matched external control",
+        "enrollment discrepancies (registry 95; 103 treated; 108 recruited; 107 analyzed; 120 controls) recorded, not reconciled",
+        "2023 30-month values (PFS 77% vs 39.8%; OS 83.5% vs 73.5%; 99.5% Bayesian probability) transcribed correctly",
+        "2026 5-year values: PFS HR 0.32 (0.22-0.45), OS HR 0.43 (0.28-0.65), PFS2 HR 0.26 (0.17-0.41); follow-up 71.1 vs 117.8 months",
+        "subgroup exception (≥3 HRCAs) marked qualitative/hypothesis, not a numeric estimate",
+        "no safety or MRD rows created from abstracts (not reported in retrieved text)"
+      ]
+    },
+    {
+      "review_id": "R-009",
+      "scope": "IMS–IMWG 2025 CGS reference definition (CGS-2025-CONSENSUS)",
+      "source_snapshot": "CGS-JCO-2025",
+      "clinical_reviewer": null,
+      "statistical_reviewer": null,
+      "status": "pending",
+      "checks": [
+        "abstract quote and Table 1 criteria match PMC13445576",
+        "threshold discrepancy (abstract '>20%' vs Table 1 'CCF ≥20%'; β2M '≥5.5 mg/L' vs '>5.5 mg/dL') flagged as D-010, not silently resolved",
+        "1q+ definition (gain 3 copies vs amp ≥4 copies) and NGS-based TP53 method recorded from Table 1 footnotes",
+        "erratum PMC13470823 not yet checked"
+      ]
+    }
+  ],
+  "summary": {
+    "total_outcome_rows": 48,
+    "by_trial": {"PERSEUS": 16, "GMMG-HD7": 16, "GMMG-CONCEPT": 10, "MUKnine OPTIMUM": 6},
+    "reviewed_rows": 0,
+    "pending_rows": 48
+  }
+}

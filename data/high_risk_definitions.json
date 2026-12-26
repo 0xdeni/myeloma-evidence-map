@@ -1,0 +1,206 @@
+{
+  "schema_version": "0.1.0",
+  "generated": "2026-12-26",
+  "note": "One entry per verbatim high-risk definition per source snapshot. A trial can appear more than once. CGS = 2025 IMS-IMWG Consensus Genomic Staging. The CGS primary consensus paper is NOT yet curated in this seed; CGS mapping status is recorded conservatively.",
+  "definitions": [
+    {
+      "def_id": "CGS-2025-CONSENSUS",
+      "trial_id": "IMS–IMWG CGS 2025",
+      "snapshot_id": "CGS-JCO-2025",
+      "definition_status": "reference_standard",
+      "verbatim_definition": "The Panel proposes the following Consensus Genomic Staging (CGS) of HRMM which relies upon the presence of at least one of these abnormalities: (1) del(17p), with a cutoff of >20% clonal fraction, and/or TP53 mutation; (2) an IgH translocation including t(4;14), t(14;16), or t(14;20) along with 1q+ and/or del(1p32); (3) monoallelic del(1p32) along with 1q+ or biallelic del(1p32); or (4) β2 microglobulin ≥5.5 mg/L with normal creatinine (<1.2 mg/dL).",
+      "locator": "Abstract (J Clin Oncol 2025;43(24):2739-2751; doi:10.1200/JCO-24-01893; PMC13445576)",
+      "table_criteria": {
+        "verbatim_definition": "Criteria for HRMM: Del(17p) and/or TP53 mutation; One of these translocations—t(4;14) or t(14;16) or t(14;20)—co-occurring with 1q+ and/or del(1p32); Monoallelic del(1p32) along with 1q+, or biallelic del(1p32); High β2M (>5.5 mg/dL) with normal creatinine (<1.2 mg/dL).",
+        "footnotes": "Del(17p): CCF ≥20%, by analyses conducted on CD138-positive/purified cells. TP53 mutation: assessed using an NGS-based method. 1q+: gain (3 copies) or amplification (≥4 copies) of the long arm of chromosome 1.",
+        "locator": "Table 1 and footnotes a–b (PMC13445576)"
+      },
+      "structured_flags": {
+        "criterion_1": "del(17p) and/or TP53 mutation",
+        "del17p_threshold": "Table 1 footnote: CCF ≥20% (CD138-purified cells); abstract says >20% clonal fraction — see D-010",
+        "tp53_mutation": "included; NGS-based method",
+        "criterion_2": "t(4;14) or t(14;16) or t(14;20) co-occurring with 1q+ and/or del(1p32)",
+        "criterion_3": "monoallelic del(1p32) with 1q+, or biallelic del(1p32)",
+        "criterion_4": "β2M >5.5 mg/dL with creatinine <1.2 mg/dL (Table 1); abstract says ≥5.5 mg/L; body text says ≥5.5 mg/dL — see D-010",
+        "1q_plus_definition": "gain (3 copies) or amplification (≥4 copies) of 1q (Table 1 footnote)",
+        "any_one_criterion_sufficient": true,
+        "binary_risk_groups": "high-risk vs standard-risk"
+      },
+      "baseline_counts": null,
+      "notes": "Reference standard, curated December 2026 from the PMC full text (author manuscript, PMC13445576) and PubMed abstract (PMID 40489728). Erratum J Clin Oncol 2025;43(22):2553 (PMC13470823) not yet checked. Any one criterion is sufficient for high-risk. Threshold wording differs between the abstract and Table 1 — see discrepancies.md D-010. Not a trial arm; no outcome rows attach to this entry."
+    },
+    {
+      "def_id": "PERSEUS-DEF-ASCO2026",
+      "trial_id": "PERSEUS",
+      "snapshot_id": "PERSEUS-ASCO-2026",
+      "definition_status": "verbatim",
+      "verbatim_definition": "Classic FISH high risk was defined per-protocol by the presence of del17p, t(14;16), and/or t(4;14).",
+      "locator": "Methods (ASCO 2026 abstract 7505)",
+      "structured_flags": {
+        "standalone_any_of": ["del17p", "t(14;16)", "t(4;14)"],
+        "requires_combination": false,
+        "iss_required": false,
+        "gain_1q": "not included in the per-protocol FISH definition",
+        "amp_1q": "used only inside the CGS post-hoc criteria (amp1q with IgH translocation or del1p, or amp1q + del1p)",
+        "del17p_clonal_fraction": "not specified",
+        "tp53_mutation": "not part of per-protocol FISH definition; included in CGS post-hoc criteria (del17p/TP53 mutations)",
+        "del_1p32": "not part of per-protocol FISH definition; included in CGS post-hoc criteria",
+        "separate_ultra_high_risk": false
+      },
+      "cgs_criteria_as_reported": {
+        "verbatim_definition": "Per the new IMS/IMWG CGS criteria, high risk was defined post-hoc by the presence of del17p/TP53 mutations; t(4;14) or t(14;16) or t(14;20) with additional amp1q or del1p; amp1q and del1p; biallelic del1p; and high β2 microglobulin with normal renal function.",
+        "locator": "Methods (ASCO 2026 abstract 7505)",
+        "note": "Criterion wording as summarised in the meeting abstract, not the CGS consensus paper itself. Thresholds (clonal fraction, β2M/creatinine cut-offs) are not repeated here; curate from the primary consensus paper."
+      },
+      "baseline_counts": {
+        "quote": "Of 664 pts from whom BM was collected, 434 patient DNA samples were available for NGS testing... Of 434 pts evaluated, 152 (35%) were high risk by CGS... Using CGS criteria, 17% of pts were reclassified from standard risk to high risk; additionally, 4% of pts previously classified as high risk were reclassified as standard risk.",
+        "locator": "Methods; Results (ASCO 2026 abstract 7505)",
+        "n_randomized": 709,
+        "n_bm_collected": 664,
+        "n_ngs_evaluable": 434,
+        "cgs_high_risk_n": 152,
+        "cgs_high_risk_pct": 35.0,
+        "reclassified_SR_to_HR_pct": 17,
+        "reclassified_HR_to_SR_pct": 4
+      },
+      "cgs_mapping": {
+        "status": "direct_post_hoc_assignment_in_subset",
+        "missing_information": "CGS assignment is reported directly for 434/709 patients; the remaining 275 had no DNA available for NGS. Post-hoc analysis of a conference abstract; absolute PFS rates by CGS group are not reported."
+      },
+      "notes": "Retrieved December 2026 from the ASCO 2026 meeting abstract after the user passed the browser check. Replaces the earlier 'not retrieved' entry. The per-protocol FISH definition (no 1q) is quoted in the abstract's Methods; the full NEJM protocol/supplement was still not retrievable, so protocol wording has not been checked against the primary paper."
+    },
+    {
+      "def_id": "GMMG-HD7-DEF-JCO2025",
+      "trial_id": "GMMG-HD7",
+      "snapshot_id": "HD7-JCO-2025",
+      "definition_status": "verbatim",
+      "verbatim_definition": "High-risk cytogenetics defined as the presence of at least one of the following mutations: del(17) (p13), t(4;14) (p16;q32), or t(14;16) (q32;q23).",
+      "locator": "Table 1, footnote b",
+      "structured_flags": {
+        "standalone_any_of": ["del(17)(p13)", "t(4;14)(p16;q32)", "t(14;16)(q32;q23)"],
+        "requires_combination": false,
+        "iss_required": false,
+        "gain_1q": "not included in this definition as printed",
+        "amp_1q": "not included in this definition as printed",
+        "del17p_clonal_fraction": "not specified",
+        "tp53_mutation": "not included in this definition as printed",
+        "del_1p32": "not mentioned",
+        "separate_ultra_high_risk": false
+      },
+      "baseline_counts": {
+        "quote": "Table 1, High-risk cytogenetics, No. (%): Isa-RVd (n = 331): No 254 (77), Yes 58 (18), Unknown 19 (6); RVd (n = 329): No 234 (71), Yes 66 (20), Unknown 29 (9).",
+        "locator": "Table 1, Baseline Patient Characteristics",
+        "by_arm": [
+          {"arm_id": "HD7-B", "n": 331, "high_risk_yes": 58, "high_risk_no": 254, "high_risk_unknown": 19},
+          {"arm_id": "HD7-A", "n": 329, "high_risk_yes": 66, "high_risk_no": 234, "high_risk_unknown": 29}
+        ]
+      },
+      "cgs_mapping": {
+        "status": "not_directly_comparable",
+        "missing_information": "CGS requires additional variables (e.g. del(17p) clonal fraction, TP53 mutation status, biallelic del(1p32), co-occurrence of lesions, beta2-microglobulin/creatinine) not present in this definition. Assignment of trial patients to CGS high-risk vs standard-risk is not possible from the published definition alone."
+      },
+      "notes": "Differs from the EHA 2022 abstract definition for the same trial, which included gain1q21 (>=3 copies) and reported 45.2% high-risk vs 18-20% in this table. Unresolved; check JCO Data Supplement/statistical analysis plan. See discrepancies.md D-003."
+    },
+    {
+      "def_id": "GMMG-HD7-DEF-EHA2022",
+      "trial_id": "GMMG-HD7",
+      "snapshot_id": "HD7-EHA-2022",
+      "definition_status": "verbatim",
+      "verbatim_definition": "High-risk and ultra high-risk cytogenetics were defined as at least one or two of the following aberrations, respectively: del17p, t(4;14), t(14;16), gain1q21 (≥ 3 copies).",
+      "locator": "Methods",
+      "structured_flags": {
+        "standalone_any_of": ["del17p", "t(4;14)", "t(14;16)", "gain1q21 (>=3 copies)"],
+        "requires_combination": false,
+        "iss_required": false,
+        "gain_1q": "included at >=3 copies",
+        "amp_1q": "not distinguished; gain1q21 defined as >=3 copies",
+        "del17p_clonal_fraction": "not specified",
+        "tp53_mutation": "not mentioned",
+        "del_1p32": "not mentioned",
+        "separate_ultra_high_risk": true,
+        "ultra_high_risk_definition": "at least two of the listed aberrations"
+      },
+      "baseline_counts": {
+        "quote": "264 of 584 (45.2%) and 82 of 580 (14.1%) evaluable patients had high-risk and ultra high-risk cytogenetics, respectively.",
+        "locator": "Results",
+        "additional_quote": "Del17p, t(4;14), t(14;16) and gain 1q21 were present in 59 of 615 (9.6%), 67 of 613 (10.9%), 17 of 609 (2.8%) and 218 of 583 (37.4%) evaluable patients, respectively."
+      },
+      "cgs_mapping": {
+        "status": "not_directly_comparable",
+        "missing_information": "No clonal fraction or TP53 mutation data; gain1q21 is treated as a standalone risk marker, whereas CGS uses 1q+ only in combination with an IgH translocation or del(1p32)."
+      },
+      "notes": "Earlier conference abstract (data cutoff Dec 2021, MRD after induction). Not the same definition or timepoint as JCO 2025. Do not pool. See discrepancies.md D-003."
+    },
+    {
+      "def_id": "GMMG-CONCEPT-DEF-JCO2024",
+      "trial_id": "GMMG-CONCEPT",
+      "snapshot_id": "CONCEPT-JCO-2024",
+      "definition_status": "verbatim",
+      "verbatim_definition": "Adult patients with HR NDMM were eligible, with HR defined by ISS stage II or III combined with ≥1 of the following: del17p (in >10% of purified cells), t(4;14), t(14;16), or more than three 1q21 copies (amplification 1q21 [amp1q21]) as high-risk cytogenetic aberrations (HRCAs); primary plasma cell leukemia was eligible.",
+      "locator": "Methods, Patients",
+      "structured_flags": {
+        "standalone_any_of": ["del17p (>10% of purified cells)", "t(4;14)", "t(14;16)", "amp1q21 (>3 copies)"],
+        "requires_combination": true,
+        "combination_requirement": "ISS stage II or III AND at least one listed HRCA",
+        "iss_required": "II or III",
+        "gain_1q": "not counted; requires >3 copies (amp1q21)",
+        "amp_1q": ">3 copies",
+        "del17p_clonal_fraction": ">10% of purified cells",
+        "tp53_mutation": "not mentioned",
+        "del_1p32": "not mentioned",
+        "plasma_cell_leukemia_eligible": true,
+        "separate_ultra_high_risk": false
+      },
+      "baseline_counts": {
+        "quote": "Del(17p) was the most common HRCA (TE, 44.4%; TNE, 42.3%); about one third of evaluable TE/TNE patients presented two or more HRCAs, respectively.",
+        "locator": "Abstract, Results",
+        "additional_quote": "Del(17p) was the most common HRCA, followed by t(4;14) and amp1q21. About one third of evaluable patients had >=2 HRCAs; in eight TE and two TNE patients, >=1 HRCA was not tested for; therefore, patients could not be uniquely categorized.",
+        "additional_locator": "Results, Patients"
+      },
+      "cgs_mapping": {
+        "status": "not_directly_comparable",
+        "missing_information": "Uses mandatory ISS II/III gating, counts only amp1q21 (>3 copies), uses a >10% del17p clonal threshold, and does not include TP53 mutation or del(1p32). CGS status cannot be derived from the published definition alone."
+      },
+      "notes": "Single-arm study restricted to high-risk patients; different high-risk definition from GMMG-HD7 and from CGS. Any comparison of Isa-KRd (CONCEPT) with Isa-RVd (HD7) or D-VRd (PERSEUS) is cross-trial and invalid as head-to-head evidence."
+    },
+    {
+      "def_id": "MUKNINE-DEF-JCO2023",
+      "trial_id": "MUKnine OPTIMUM",
+      "snapshot_id": "MUKNINE-JCO-2023",
+      "definition_status": "verbatim",
+      "verbatim_definition": "Transplant-eligible all-comers NDMM patients were profiled for UHiR disease, defined by presence of ≥2 genetic risk markers t(4;14)/t(14;16)/t(14;20), del(1p), gain(1q), and del(17p), and/or SKY92 gene expression risk signature.",
+      "locator": "Abstract, Methods (J Clin Oncol 2023)",
+      "additional_definition_quote": {
+        "verbatim_definition": "High-risk multiple myeloma, defined by two or more high-risk cytogenetic abnormalities (HRCAs), high-risk gene expression profiling (GEP), or plasma cell leukaemia, remains associated with poor long-term outcomes despite quadruplet induction therapy.",
+        "locator": "Abstract, Background (Lancet Oncol 2026)"
+      },
+      "structured_flags": {
+        "ultra_high_risk_any_of": ["≥2 of t(4;14), t(14;16), t(14;20), del(1p), gain(1q), del(17p)", "SKY92 gene expression risk signature", "plasma cell leukaemia (per 2026 abstract)"],
+        "requires_combination": "≥2 genetic risk markers OR SKY92 high-risk signature; plasma cell leukaemia also eligible",
+        "iss_required": false,
+        "gain_1q": "counted as one of the ≥2 markers; copy-number threshold not specified in abstract",
+        "del_1p": "listed as del(1p); monoallelic vs biallelic not specified in abstract",
+        "del17p_clonal_fraction": "not specified",
+        "tp53_mutation": "not mentioned",
+        "gene_expression": "SKY92 risk signature",
+        "plasma_cell_leukemia_eligible": true,
+        "separate_ultra_high_risk": true
+      },
+      "baseline_counts": {
+        "quote": "Of 412 screened NDMM OPTIMUM patients, 103 were identified as UHiR or PCL and subsequently treated on trial with Dara-CVRd; 117 MyeXI patients identified as UHiR formed the external comparator arm... Between Sept 29, 2017, and Sept 24, 2019, 108 participants with high-risk multiple myeloma were recruited to OPTIMUM and 107 were included in the analysis, with 120 genetically matched patients from the Myeloma XI trial (external control).",
+        "locator": "J Clin Oncol 2023 Abstract, Results; Lancet Oncol 2026 Abstract, Findings",
+        "n_screened": 412,
+        "n_treated_2023": 103,
+        "n_external_controls_2023": 117,
+        "n_recruited_2026": 108,
+        "n_analyzed_2026": 107,
+        "n_external_controls_2026": 120
+      },
+      "cgs_mapping": {
+        "status": "not_directly_comparable",
+        "missing_information": "UHiR requires ≥2 risk markers, a GEP signature, or plasma cell leukaemia; CGS requires any one of four criteria. Copy-number thresholds, clonal fraction, TP53 status, and monoallelic vs biallelic del(1p) are not specified in the retrieved abstracts."
+      },
+      "notes": "Definition from the primary publication abstracts; full text not retrieved (JCO 2023 non-OA; Lancet Oncol 2026 open access, full text not retrieved). Includes plasma cell leukaemia. The trial uses 'ultra-high-risk' (UHiR), not the CGS term 'high-risk'."
+    }
+  ]
+}

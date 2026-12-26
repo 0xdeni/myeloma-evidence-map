@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Myeloma Evidence Map</title>
+  <meta name="description" content="A provenance-first evidence map for high-risk multiple myeloma: what modern trials show, for which definitions, and where the evidence is missing.">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <div class="eyebrow">Research evidence map · Phase 0 seed</div>
+      <h1>Myeloma Evidence Map</h1>
+      <p class="lede">Which treatments work best for which high-risk multiple myeloma patients — and where the evidence is missing.</p>
+      <div class="header-chips">
+        <span class="h-chip">Not medical advice</span>
+        <span class="h-chip">All rows pending review</span>
+        <span class="h-chip">Tier B · observed aggregate only</span>
+      </div>
+    </div>
+  </header>
+
+  <nav class="tabs" id="tabs" aria-label="Views">
+    <div class="wrap tab-row" role="tablist">
+      <button type="button" class="tab active" data-view="map" role="tab" aria-selected="true">Evidence map</button>
+      <button type="button" class="tab" data-view="explorer" role="tab" aria-selected="false">Outcome explorer</button>
+      <button type="button" class="tab" data-view="defs" role="tab" aria-selected="false">High-risk definitions</button>
+      <button type="button" class="tab" data-view="docs" role="tab" aria-selected="false">Gaps &amp; ledger</button>
+    </div>
+  </nav>
+
+  <main class="wrap">
+    <div id="load-error" class="banner error" role="alert" hidden></div>
+
+    <section id="view-map" class="view" aria-label="Evidence map"></section>
+
+    <section id="view-explorer" class="view" hidden aria-label="Outcome explorer">
+      <h2 class="view-title">Outcome explorer</h2>
+      <p class="view-intro">Every curated outcome row, filterable. Values, quotes, locators, and review status are shown as stored in the seed files. All rows are unreviewed.</p>
+      <div class="filter-card">
+        <div class="field search-field">
+          <label for="f-search">Search</label>
+          <input id="f-search" type="search" placeholder="Trial, endpoint, outcome ID, quote text…" autocomplete="off">
+        </div>
+        <div class="field">
+          <label for="f-trial">Trial</label>
+          <select id="f-trial"></select>
+        </div>
+        <div class="field">
+          <label for="f-endpoint">Endpoint</label>
+          <select id="f-endpoint"></select>
+        </div>
+        <div class="field">
+          <label for="f-subgroup">Subgroup</label>
+          <select id="f-subgroup"></select>
+        </div>
+        <div class="field">
+          <label for="f-claim">Claim type</label>
+          <select id="f-claim"></select>
+        </div>
+        <button id="f-reset" class="btn-reset" type="button">Reset</button>
+      </div>
+      <p id="result-count" class="result-count" aria-live="polite"></p>
+      <div id="outcome-list" class="grid outcome-grid"></div>
+    </section>
+
+    <section id="view-defs" class="view" hidden aria-label="High-risk definitions">
+      <h2 class="view-title">High-risk definitions, exactly as printed</h2>
+      <p class="view-intro">Each trial defines “high-risk” differently. The verbatim definition and the flags needed to compare them are stored side by side. None of these definitions is equivalent to the others or to the 2025 IMS–IMWG CGS without extra data.</p>
+      <div id="defs-list" class="grid defs-grid"></div>
+    </section>
+
+    <section id="view-docs" class="view" hidden aria-label="Evidence gaps and claims ledger">
+      <div id="docs-loading" class="muted">Loading documents…</div>
+      <div id="gaps-rendered" class="doc"></div>
+      <div id="ledger-rendered" class="doc"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p><strong>Research use only.</strong> This is a curated evidence map, not medical advice and not a clinical decision-support tool. Every outcome row is unreviewed (pending clinical and statistical sign-off).</p>
+      <p id="footer-data">Data: PERSEUS · GMMG-HD7 · GMMG-CONCEPT · MUKnine OPTIMUM. Every value traces to a quote and locator in the seed files under <code>data/</code>.</p>
+    </div>
+  </footer>
+
+  <noscript>
+    <div class="wrap"><div class="banner error">This explorer needs JavaScript to load the seed data files.</div></div>
+  </noscript>
+
+  <script src="./app.js"></script>
+</body>
+</html>
